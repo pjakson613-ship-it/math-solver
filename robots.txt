@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pjakson613-ship-it.github.io/math-solver/sitemap.xml
