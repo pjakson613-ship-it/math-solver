@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pjakson613-ship-it.github.io/math-solver/sitemap.xml
+Sitemap: https://adapter-math.pages.dev/sitemap.xml
